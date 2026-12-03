@@ -1,0 +1,34 @@
+[versions]
+# Libraries
+kotlin            = "2.1.0"
+jabel             = "2.0.0"
+asm               = "5.2"
+guava             = "24.1.1-jre"
+gson              = "2.8.6"
+annotations       = "26.1.0"
+
+# Mods
+forgelin          = "2.1.0.0"
+mixinBooter       = "9.1"
+
+# Plugins
+ideaExt           = "1.1.7"
+retrofuturaGradle = "1.4.9"
+curseGradle       = "1.4.0"
+
+[libraries]
+# Libraries
+jabel             = { group = "net.morphismmc"                   , name = "jabel"              , version.ref = "jabel"             }
+asm               = { group = "org.ow2.asm"                      , name = "asm-debug-all"      , version.ref = "asm"               }
+guava             = { group = "com.google.guava"                 , name = "guava"              , version.ref = "guava"             }
+gson              = { group = "com.google.code.gson"             , name = "gson"               , version.ref = "gson"              }
+annotations       = { group = "org.jetbrains"                    , name = "annotations"        , version.ref = "annotations"       }
+
+# Mods
+forgelin          = { group = "io.github.chaosunity.forgelin"    , name = "Forgelin-Continuous", version.ref = "forgelin"          }
+mixinBooter       = { group = "zone.rong"                        , name = "mixinbooter"        , version.ref = "mixinBooter"       }
+
+[plugins]
+ideaExt           = { id = "org.jetbrains.gradle.plugin.idea-ext"                              , version.ref = "ideaExt"           }
+retrofuturaGradle = { id = "com.gtnewhorizons.retrofuturagradle"                               , version.ref = "retrofuturaGradle" }
+curseGradle       = { id = "com.matthewprenger.cursegradle"                                    , version.ref = "curseGradle"       }
