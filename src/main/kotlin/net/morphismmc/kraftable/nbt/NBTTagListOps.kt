@@ -128,3 +128,10 @@ operator fun NBTTagList.minus(tag: NBTBase): NBTTagList = toNBTTagList().apply {
 fun Iterable<NBTBase>.toNBTTagList(): NBTTagList = NBTTagList().also { list ->
     forEach { list.appendTag(it) }
 }
+
+inline fun <T : NBTBase> NBTTagList(size: Int, delegate: (Int) -> T): NBTTagList {
+    val list = NBTTagList()
+    for (i in 0 until size)
+        list.appendTag(delegate(i))
+    return list
+}
