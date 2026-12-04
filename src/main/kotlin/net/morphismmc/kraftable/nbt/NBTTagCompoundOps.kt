@@ -63,3 +63,12 @@ fun NBTTagCompound.toMap(): Map<String, NBTBase> = keySet.associateWith { getTag
 fun Map<String, NBTBase>.toNBTTagCompound(): NBTTagCompound = NBTTagCompound().also { compound ->
     forEach { (key, tag) -> compound.setTag(key, tag) }
 }
+
+inline fun NBTTagCompound(size: Int, delegate: (Int) -> Pair<String, NBTBase>): NBTTagCompound {
+    val list = NBTTagCompound()
+    for (i in 0 until size) {
+        val (key, value) = delegate(i)
+        list.setTag(key, value)
+    }
+    return list
+}
